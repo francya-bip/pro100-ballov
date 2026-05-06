@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, initial-scale=1.0">
+    <title>Про100 баллов | Онлайн-школа ЕГЭ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- НАВИГАЦИЯ -->
+<nav class="main-nav">
+    <div class="nav-container">
+        <a href="#" class="logo">📚 Про100 баллов</a>
+        <ul class="nav-menu">
+            <li><a href="#benefits" class="nav-link">Почему мы</a></li>
+            <li><a href="#subjects" class="nav-link">Предметы</a></li>
+            <li><a href="#teachers" class="nav-link">Преподаватели</a></li>
+            <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+            <li><a href="#contact" class="nav-link">Контакты</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+<section class="hero">
+    <div class="container">
+        <div class="exam-timer">
+    <p>⏳ До ЕГЭ осталось:</p>
+    <div id="countdown" class="timer-digits">-- дн -- ч -- мин -- с</div>
+</div>
+        <h1>Сдай ЕГЭ на 90+ баллов</h1>
+        <p>Индивидуальный подход, авторские методики и реальные преподаватели – эксперты ЕГЭ</p>
+        <button class="btn-primary" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Записаться на пробный урок</button>
+    </div>
+</section>
+
+<!-- БЛОК ПРЕИМУЩЕСТВ -->
+<div class="container" id="benefits">
+    <h2 class="section-title">Почему выбирают нас</h2>
+    <div class="benefits-grid">
+        <div class="benefit-card">
+            <div class="benefit-icon">🎓</div>
+            <h3>Эксперты ЕГЭ</h3>
+            <p>Все преподаватели имеют опыт проверки ЕГЭ и знают все лайфхаки</p>
+        </div>
+        <div class="benefit-card">
+            <div class="benefit-icon">📊</div>
+            <h3>Результаты 85+</h3>
+            <p>92% наших учеников сдают ЕГЭ на 80+ баллов</p>
+        </div>
+        <div class="benefit-card">
+            <div class="benefit-icon">🕒</div>
+            <h3>Гибкий график</h3>
+            <p>Утром, днём или вечером – занимайтесь когда удобно</p>
+        </div>
+        <div class="benefit-card">
+            <div class="benefit-icon">💻</div>
+            <h3>Онлайн-платформа</h3>
+            <p>Вебинары, домашние задания с автопроверкой, личный кабинет</p>
+        </div>
+    </div>
+</div>
+
+<!-- Блиц-опрос: какой предмет нужен? -->
+<div class="quiz-block" id="quiz">
+    <div class="container">
+        <h2 class="section-title">Какой предмет вас интересует?</h2>
+        <div class="quiz-buttons">
+            <button class="quiz-btn" data-subject="math">📐 Математика (профиль)</button>
+            <button class="quiz-btn" data-subject="russian">📖 Русский язык</button>
+            <button class="quiz-btn" data-subject="physics">⚛ Физика</button>
+        </div>
+        <div id="quiz-recommendation" class="quiz-result" style="display: none;">
+            <!-- сюда будет подставляться рекомендация -->
+        </div>
+    </div>
+</div>
+
+
+<!-- Детальный блок о школе -->
+<div class="about-detailed" id="about">
+    <div class="container">
+        <h2 class="section-title">О школе «Про100 баллов»</h2>
+        <div class="about-detailed-content">
+            <div class="about-text">
+                <p>«Про100 баллов» — это онлайн-школа, созданная экспертами ЕГЭ для тех, кто хочет поступить на бюджет. Мы не просто готовим к экзаменам — мы формируем навыки и уверенность.</p>
+                <ul>
+                    <li>📚 Авторские методики, разработанные на основе реальных заданий ЕГЭ прошлых лет.</li>
+                    <li>🎓 Преподаватели — действующие эксперты ЕГЭ и члены предметных комиссий.</li>
+                    <li>💻 Интерактивная платформа с вебинарами, записями уроков и домашними заданиями с автопроверкой.</li>
+                    <li>🏆 Более 85% учеников сдают ЕГЭ на 80+ баллов, 15% получают 95+.</li>
+                </ul>
+                <p>Присоединяйтесь к сообществу мотивированных ребят и достигните своих целей!</p>
+            </div>
+            <div class="about-stats-detailed">
+                <div class="stat-item-bl"><span class="stat-num">12 лет</span><span>на рынке онлайн-образования</span></div>
+                <div class="stat-item-bl"><span class="stat-num">30+</span><span>преподавателей-предметников</span></div>
+                <div class="stat-item-bl"><span class="stat-num">8 000+</span><span>выпускников</span></div>
+                <div class="stat-item-bl"><span class="stat-num">97%</span><span>рекомендуют школу друзьям</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ПРЕДМЕТЫ / КУРСЫ -->
+<div class="container" id="subjects">
+    <h2 class="section-title">Подготовка по любым предметам</h2>
+    <div class="subjects-grid">
+        <div class="subject-card">
+            <img src="img/math.jpg" alt="Математика" class="subject-img">
+            <h3>Математика (профиль)</h3>
+            <p>Разбор всех типов заданий, методы решения, работа с параметрами</p>
+            <span class="price">от 600 ₽/занятие</span>
+        </div>
+        <div class="subject-card">
+            <img src="img/russian.jpg" alt="Русский язык" class="subject-img">
+            <h3>Русский язык</h3>
+            <p>Сочинение, тесты, вся теория – доведём до автоматизма</p>
+            <span class="price">от 550 ₽/занятие</span>
+        </div>
+        <div class="subject-card">
+            <img src="img/physics.jpg" alt="Физика" class="subject-img">
+            <h3>Физика</h3>
+            <p>Эксперименты, формулы, решение задач второй части</p>
+            <span class="price">от 700 ₽/занятие</span>
+        </div>
+        <div class="subject-card">
+            <img src="img/society.jpg" alt="Обществознание" class="subject-img">
+            <h3>Обществознание</h3>
+            <p>Термины, законы, план-схемы для эссе</p>
+            <span class="price">от 550 ₽/занятие</span>
+        </div>
+    </div>
+</div>
+
+<!-- Калькулятор: русский язык -->
+<div class="calc-wrapper" id="calc-russian">
+    <div class="container">
+        <h2 class="section-title">Рассчитайте стоимость русского языка</h2>
+        <div class="calc-card">
+            <div class="calc-row">
+                <label>Длительность урока:</label>
+                <select id="durationSelect">
+                    <option value="40">40 минут (650 ₽)</option>
+                    <option value="60" selected>60 минут (850 ₽)</option>
+                    <option value="90">90 минут (1200 ₽)</option>
+                </select>
+            </div>
+            <div class="calc-row">
+                <label>Класс ученика:</label>
+                <select id="gradeSelect">
+                    <option value="10">10 класс (базовая подготовка)</option>
+                    <option value="11" selected>11 класс (интенсив)</option>
+                </select>
+            </div>
+            <div class="calc-result-block">
+                <p>Цена одного занятия:</p>
+                <span id="lessonPriceResult" class="price-big">850 ₽</span>
+            </div>
+            <button class="btn-primary calc-submit" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Записаться на пробный урок</button>
+        </div>
+    </div>
+</div>
+
+<!-- ПРЕПОДАВАТЕЛИ -->
+<div class="container" id="teachers">
+    <h2 class="section-title">Ведущие преподаватели</h2>
+    <div class="teachers-container">
+        <div class="teacher-card">
+            <img src="img/teacher1.jpg" alt="Анна Иванова" class="teacher-photo">
+            <h3>Анна Иванова</h3>
+            <p>Эксперт ЕГЭ по математике, стаж 9 лет. Выпустила 14 стобалльников.</p>
+        </div>
+        <div class="teacher-card">
+            <img src="img/teacher3.jpg" alt="Дмитрий Козлов" class="teacher-photo">
+            <h3>Дмитрий Козлов</h3>
+            <p>Кандидат филологических наук, автор учебных пособий по русскому языку.</p>
+        </div>
+        <div class="teacher-card">
+            <img src="img/teacher2.jpg" alt="Мария Смирнова" class="teacher-photo">
+            <h3>Мария Смирнова</h3>
+            <p>Специализация – физика и олимпиадная подготовка. Средний балл учеников – 89.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Абонементы -->
+<div class="subscriptions-block" id="subscriptions">
+    <div class="container">
+        <h2 class="section-title">Выберите абонемент</h2>
+        <div class="subscriptions-flex">
+            <div class="sub-item">
+                <h3>1 месяц</h3>
+                <div class="sub-price">5 490 ₽</div>
+                <div class="sub-desc">8 занятий / 2 раза в неделю</div>
+                <ul>
+                    <li>✓ Доступ к вебинарам</li>
+                    <li>✓ Домашние задания с проверкой</li>
+                </ul>
+                <button class="btn-sub" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Выбрать</button>
+            </div>
+            <div class="sub-item popular">
+                <div class="popular-tag">🔥 Хит</div>
+                <h3>3 месяца</h3>
+                <div class="sub-price">15 990 ₽</div>
+                <div class="sub-desc">24 занятия (экономия 8%)</div>
+                <ul>
+                    <li>✓ Все из месяца +</li>
+                    <li>✓ 2 пробных экзамена</li>
+                    <li>✓ Индивидуальный план</li>
+                </ul>
+                <button class="btn-sub" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Выбрать</button>
+            </div>
+            <div class="sub-item">
+                <h3>6 месяцев</h3>
+                <div class="sub-price">29 990 ₽</div>
+                <div class="sub-desc">48 занятий (экономия 15%)</div>
+                <ul>
+                    <li>✓ Интенсивная подготовка</li>
+                    <li>✓ 4 пробных экзамена</li>
+                    <li>✓ Личный куратор</li>
+                </ul>
+                <button class="btn-sub" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Выбрать</button>
+            </div>
+            <div class="sub-item">
+                <h3>1 год</h3>
+                <div class="sub-price">58 990 ₽</div>
+                <div class="sub-desc">96 занятий (экономия 30%)</div>
+                <ul>
+                    <li>✓ Полный курс + повторение</li>
+                    <li>✓ Гарантия поступления на бюджет</li>
+                    <li>✓ Доступ ко всем материалам школы</li>
+                </ul>
+                <button class="btn-sub" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">Выбрать</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ОТЗЫВЫ ВЫПУСКНИКОВ -->
+<div class="container" id="reviews">
+    <h2 class="section-title">Наши выпускники говорят</h2>
+    <div class="reviews-grid">
+        <div class="review-card">
+            <p>“Готовился у Анны Ивановой по математике. Результат – 94 балла! Огромное спасибо за структуру и поддержку.”</p>
+            <div class="review-author">— Артём, поступление в МГУ</div>
+        </div>
+        <div class="review-card">
+            <p>“Русский язык был камнем преткновения. Дмитрий Козлов объяснил всё простым языком. Написала сочинение на максимум. Итог – 98 баллов.”</p>
+            <div class="review-author">— Екатерина, бюджет ВШЭ</div>
+        </div>
+        <div class="review-card">
+            <p>“За полгода физика с нуля до 85 баллов. Реально, если верить в себя и правильно выбрать преподавателя. Спасибо Марии!”</p>
+            <div class="review-author">— Илья, МФТИ</div>
+        </div>
+    </div>
+</div>
+
+<!-- ФОРМА ЗАЯВКИ + БЛОК КОНТАКТОВ -->
+<div class="container" id="contact">
+    <div class="callback-form" id="application">
+        <h3>Оставьте заявку на бесплатную консультацию</h3>
+        <p>Мы поможем подобрать программу и преподавателя</p>
+        <form id="applicationForm">
+            <input type="text" id="userName" placeholder="Ваше имя" required>
+            <input type="tel" id="userPhone" placeholder="Телефон" required>
+            <textarea rows="2" placeholder="Предмет, какие вопросы"></textarea>
+            <button type="submit" class="submit-btn" id="sendApplicationBtn">Отправить заявку</button>
+        </form>
+        <div id="formStatus"></div>
+
+        <!-- Блок контактов (скрытый, появляется после отправки) -->
+        <div id="orderConfirmation" style="display: none; margin-top: 25px; border-top: 1px solid #e0c2a2; padding-top: 20px;">
+            <p>✅ Спасибо, мы получили вашу заявку!</p>
+            <p>Пожалуйста, свяжитесь с нами для уточнения деталей:</p>
+            <div style="display: flex; justify-content: center; gap: 20px; margin: 15px 0;">
+                <a href="tel:+79161234567" style="background: #b58d3c; color: white; padding: 10px 20px; border-radius: 40px; text-decoration: none;">📞 Позвонить</a>
+                <a href="#" id="telegramLink" target="_blank" style="background: #29a9e1; color: white; padding: 10px 20px; border-radius: 40px; text-decoration: none;">💬 Telegram</a>
+            </div>
+            <button id="closeContactsBtn" class="submit-btn" style="background: #6c757d;">Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<!-- ФУТЕР (КОНТАКТЫ ВНИЗУ) -->
+<div class="footer-contacts">
+    <p>📍 Онлайн-школа "Про100 баллов" — подготовка к ЕГЭ по всей России</p>
+    <p>📞 +7 (495) 123-45-67 | ✉️ info@pro100ballov.ru</p>
+    <p>© 2025 Все права защищены</p>
+</div>
+
+<!-- ТОСТ-УВЕДОМЛЕНИЯ -->
+<div id="toastMessage" class="toast"></div>
+
+<script>
+    // Данные для Telegram (можно оставить пустыми, если не нужен автотекст)
+    // Функция для отображения тостов
+    function showToast(msg) {
+        const toast = document.getElementById('toastMessage');
+        toast.innerText = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    // Получение текста заявки (можно пропустить, но для примера оставим)
+    function getApplicationText() {
+        const name = document.getElementById('userName').value || 'Клиент';
+        const phone = document.getElementById('userPhone').value || 'не указан';
+        return `📚 *Новая заявка от ${name}*%0A📞 Телефон: ${phone}%0AЖдём подтверждения.`;
+    }
+
+    // Обработка отправки формы
+    const form = document.getElementById('applicationForm');
+    const recordBtnBlock = document.querySelector('.callback-form > form');
+    const confirmationBlock = document.getElementById('orderConfirmation');
+    const btnSend = document.getElementById('sendApplicationBtn');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('userName').value.trim();
+        const phone = document.getElementById('userPhone').value.trim();
+        if (!name || !phone) {
+            showToast('Заполните имя и телефон');
+            return;
+        }
+        // Прячем форму и кнопку отправки
+        form.style.display = 'none';
+        // Показываем блок с контактами
+        confirmationBlock.style.display = 'block';
+        // Обновляем ссылку Telegram (если нужен автотекст)
+        const telegramLink = document.getElementById('telegramLink');
+        const yourUsername = 'pro100_teacher';  // 🔁 ЗАМЕНИТЕ НА РЕАЛЬНЫЙ ЛОГИН TELEGRAM
+        const text = getApplicationText();
+        telegramLink.href = `https://t.me/${yourUsername}?text=${text}`;
+        showToast('Заявка принята! Свяжитесь с нами по контактам ниже.');
+    });
+
+    // Кнопка закрытия блока контактов
+    document.getElementById('closeContactsBtn').addEventListener('click', () => {
+        confirmationBlock.style.display = 'none';
+        form.style.display = 'block';
+        form.reset();
+    });
+
+    // Плавная прокрутка для меню
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const target = document.getElementById(targetId);
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // Калькулятор стоимости (русский язык)
+function updateRussianPrice() {
+    const duration = parseInt(document.getElementById('durationSelect').value);
+    let price = 0;
+    if (duration === 40) price = 650;
+    else if (duration === 60) price = 850;
+    else if (duration === 90) price = 1200;
+    const grade = document.getElementById('gradeSelect').value;
+    if (grade === '10') price = Math.floor(price * 0.9); // скидка 10% для 10 класса
+    document.getElementById('lessonPriceResult').innerHTML = price + ' ₽';
+}
+document.getElementById('durationSelect').addEventListener('change', updateRussianPrice);
+document.getElementById('gradeSelect').addEventListener('change', updateRussianPrice);
+updateRussianPrice(); // установка начального значения
+
+    // Прокрутка к форме при клике на кнопку hero
+    // уже есть в onclick, но дублируем для надёжности
+
+    // Счётчик до ЕГЭ (примерная дата: 1 июня 2025 года)
+function updateExamTimer() {
+    const examDate = new Date(2025, 5, 1, 0, 0, 0); // 1 июня 2025 года
+    const now = new Date();
+    const diff = examDate - now;
+    
+    if (diff <= 0) {
+        document.getElementById('countdown').innerHTML = "Экзамены начались!";
+        return;
+    }
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+    document.getElementById('countdown').innerHTML = `${days}д ${hours}ч ${minutes}м ${seconds}с`;
+}
+updateExamTimer();
+setInterval(updateExamTimer, 1000);
+
+// Блиц-опрос: показываем рекомендуемый абонемент в зависимости от предмета
+const subjectsRec = {
+    math: {
+        title: "📐 Математика (профиль)",
+        rec: "Рекомендуем интенсив 6 месяцев: 48 занятий + индивидуальный куратор + 4 пробника. Стоимость — 29 990 ₽",
+        button: "Выбрать абонемент"
+    },
+    russian: {
+        title: "📖 Русский язык",
+        rec: "Идеальный выбор — курс с проверкой сочинений и анализом текстов. Абонемент на 3 месяца: 15 990 ₽",
+        button: "Узнать подробнее"
+    },
+    physics: {
+        title: "⚛ Физика",
+        rec: "Для высоких баллов рекомендуем годовой абонемент: 58 990 ₽ (полный разбор всех тем, эксперименты, разбор задач второй части)",
+        button: "Записаться на пробный урок"
+    }
+};
+document.querySelectorAll('.quiz-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        const subject = btn.getAttribute('data-subject');
+        const data = subjectsRec[subject];
+        const recDiv = document.getElementById('quiz-recommendation');
+        recDiv.innerHTML = `
+            <h3>${data.title}</h3>
+            <p>${data.rec}</p>
+            <button class="submit-btn" onclick="document.getElementById('application').scrollIntoView({behavior:'smooth'})">${data.button}</button>
+        `;
+        recDiv.style.display = 'block';
+        // плавно прокрутим к рекомендациям
+        recDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+});
+</script>
+
+
+</body>
+</html>

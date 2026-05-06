@@ -1,0 +1,516 @@
+/* ---------- ОБЩИЕ СТИЛИ ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', 'Segoe UI', sans-serif;
+    background: #f5f7fc;
+    color: #1e2a3a;
+    line-height: 1.5;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin: 60px 0 40px;
+    font-weight: 600;
+    color: #1e466e;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #f3b33d;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+/* ---------- НАВИГАЦИЯ ---------- */
+.main-nav {
+    background: #ffffff;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    flex-wrap: wrap;
+}
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #1e466e;
+    text-decoration: none;
+}
+.nav-menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+.nav-link {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: #f3b33d;
+}
+/* ---------- ГЛАВНЫЙ ЭКРАН ---------- */
+.hero {
+    background: linear-gradient(135deg, #eef2f7, #ffffff), url('img/hero-bg.jpg') no-repeat center center/cover;
+    background-blend-mode: overlay;
+    padding: 100px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 3rem;
+    color: #1e466e;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+.btn-primary {
+    background: #f3b33d;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    background: #da8c1c;
+    transform: scale(1.02);
+}
+/* ---------- ПРЕИМУЩЕСТВА ---------- */
+.benefits-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+.benefit-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: 0.3s;
+}
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+/* ---------- ПРЕДМЕТЫ ---------- */
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.subject-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+.subject-card:hover {
+    transform: translateY(-4px);
+}
+.subject-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.subject-card h3 {
+    font-size: 1.3rem;
+    margin: 15px 15px 8px;
+}
+.subject-card p {
+    margin: 0 15px 10px;
+    color: #4a627a;
+}
+.price {
+    display: inline-block;
+    margin: 5px 15px 20px;
+    font-weight: bold;
+    color: #f3b33d;
+    font-size: 1.2rem;
+}
+/* ---------- ПРЕПОДАВАТЕЛИ ---------- */
+.teachers-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.teacher-card {
+    background: white;
+    border-radius: 30px;
+    width: 280px;
+    text-align: center;
+    padding: 20px;
+}
+.teacher-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #f3b33d;
+}
+.teacher-card h3 {
+    margin-bottom: 8px;
+}
+.teacher-card p {
+    color: #4a627a;
+    font-size: 0.9rem;
+}
+/* ---------- ОТЗЫВЫ ---------- */
+.reviews-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+.review-card {
+    background: white;
+    border-radius: 20px;
+    width: 320px;
+    padding: 20px;
+    font-style: italic;
+    position: relative;
+}
+.review-author {
+    margin-top: 15px;
+    font-style: normal;
+    font-weight: bold;
+    color: #1e466e;
+}
+/* ---------- ФОРМА ЗАЯВКИ ---------- */
+.callback-form {
+    background: white;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+.callback-form input, .callback-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #dfe5ed;
+    border-radius: 30px;
+    font-family: inherit;
+}
+.submit-btn {
+    background: #f3b33d;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.submit-btn:hover {
+    background: #da8c1c;
+}
+/* ---------- ФУТЕР ---------- */
+.footer-contacts {
+    background: #1e2f3f;
+    color: #dddddd;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+.footer-contacts p {
+    margin: 8px 0;
+}
+/* ---------- ТОСТ-УВЕДОМЛЕНИЕ ---------- */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2c5f2d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    z-index: 2000;
+    opacity: 0;
+    transition: 0.3s;
+}
+.toast.show {
+    opacity: 1;
+}
+/* ---------- АДАПТИВ ---------- */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .section-title {
+        font-size: 1.7rem;
+    }
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+    .callback-form {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+/* Детальный блок о школе */
+.about-detailed {
+    background: #ffffff;
+    padding: 30px 0 60px;
+}
+.about-detailed-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+.about-text {
+    flex: 2;
+}
+.about-text p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.about-text ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.about-text li {
+    margin: 10px 0;
+}
+.about-stats-detailed {
+    flex: 1;
+    background: #f3f7fe;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.stat-item-bl {
+    text-align: center;
+}
+.stat-num {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #f3b33d;
+    display: block;
+    line-height: 1.2;
+}
+@media (max-width: 768px) {
+    .about-detailed-content {
+        flex-direction: column;
+    }
+}
+
+/* Калькулятор */
+.calc-wrapper {
+    background: #fef8f0;
+    padding: 30px 0 60px;
+}
+.calc-card {
+    background: white;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.calc-row {
+    margin-bottom: 20px;
+}
+.calc-row label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.calc-row select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+}
+.calc-result-block {
+    text-align: center;
+    margin: 20px 0;
+}
+.price-big {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e466e;
+    background: #f3f7fe;
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 50px;
+}
+.calc-submit {
+    width: 100%;
+}
+
+/* Абонементы */
+.subscriptions-block {
+    background: #eef2f7;
+    padding: 20px 0 70px;
+}
+.subscriptions-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.sub-item {
+    background: white;
+    border-radius: 30px;
+    width: 260px;
+    padding: 25px 20px;
+    text-align: center;
+    position: relative;
+    transition: 0.3s;
+}
+.sub-item:hover {
+    transform: translateY(-5px);
+}
+.popular {
+    border: 2px solid #f3b33d;
+    background: #fffdf7;
+}
+.popular-tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f3b33d;
+    color: #1e466e;
+    padding: 4px 14px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+.sub-price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #1e466e;
+    margin: 15px 0;
+}
+.sub-desc {
+    color: #5a6e7c;
+    margin-bottom: 20px;
+}
+.sub-item ul {
+    text-align: left;
+    margin: 20px 0;
+    list-style: none;
+    padding-left: 0;
+}
+.sub-item li {
+    margin: 8px 0;
+    font-size: 0.9rem;
+}
+.btn-sub {
+    background: transparent;
+    border: 2px solid #f3b33d;
+    padding: 8px 20px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-sub:hover {
+    background: #f3b33d;
+    color: black;
+}
+@media (max-width: 700px) {
+    .sub-item {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+.exam-timer {
+    background: #1e466e;
+    color: white;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 60px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.timer-digits {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-family: monospace;
+}
+@media (max-width: 600px) {
+    .timer-digits { font-size: 1rem; }
+}
+
+.quiz-block {
+    background: #ffffff;
+    padding: 20px 0 50px;
+}
+.quiz-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.quiz-btn {
+    background: #f3f7fe;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.quiz-btn:hover {
+    background: #f3b33d;
+    color: white;
+}
+.quiz-result {
+    margin-top: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #fef8f0;
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+}
