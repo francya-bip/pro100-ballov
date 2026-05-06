@@ -514,3 +514,169 @@ body {
     padding: 20px;
     text-align: center;
 }
+
+
+/* ========== АДАПТАЦИЯ ПЛАНШЕТЫ И ТЕЛЕФОНЫ ========== */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 15px;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .subjects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .teachers-container {
+        gap: 20px;
+    }
+    .teacher-card {
+        width: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* навигация — в колонку */
+    .nav-container {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    .nav-link {
+        font-size: 0.9rem;
+    }
+    /* заголовки */
+    .section-title {
+        font-size: 1.6rem;
+        margin: 40px 0 25px;
+    }
+    .hero {
+        padding: 60px 15px;
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    /* преимущества */
+    .benefits-grid {
+        gap: 15px;
+    }
+    .benefit-card {
+        width: calc(50% - 15px);
+        padding: 20px;
+    }
+    /* предметы */
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+    .subject-card {
+        max-width: 100%;
+    }
+    /* преподаватели */
+    .teachers-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .teacher-card {
+        width: 100%;
+        max-width: 280px;
+    }
+    /* отзывы */
+    .reviews-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .review-card {
+        width: 100%;
+        max-width: 320px;
+    }
+    /* калькулятор */
+    .calc-card {
+        margin: 0 15px;
+        padding: 20px;
+    }
+    .price-big {
+        font-size: 1.5rem;
+    }
+    /* абонементы */
+    .subscriptions-flex {
+        gap: 20px;
+    }
+    .sub-item {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+    /* блок о школе */
+    .about-detailed-content {
+        flex-direction: column;
+    }
+    .about-stats-detailed {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .stat-item-bl {
+        min-width: 120px;
+    }
+    /* блиц-опрос */
+    .quiz-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .quiz-btn {
+        width: 80%;
+    }
+    /* форма */
+    .callback-form {
+        margin: 20px;
+        padding: 20px;
+    }
+    /* таймер */
+    .exam-timer {
+        font-size: 0.9rem;
+        padding: 6px 18px;
+    }
+    .timer-digits {
+        font-size: 1rem;
+    }
+    /* футер */
+    .footer-contacts {
+        font-size: 0.8rem;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .benefit-card {
+        width: 100%;
+    }
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    .btn-primary, .submit-btn, .btn-sub {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    .section-title {
+        font-size: 1.4rem;
+    }
+    .stat-num {
+        font-size: 1.5rem;
+    }
+    .calc-row select {
+        font-size: 0.9rem;
+    }
+    .quiz-btn {
+        width: 100%;
+    }
+}
